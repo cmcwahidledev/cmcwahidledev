@@ -4,11 +4,9 @@
 
 ## 👨‍💻 About Me
 
-I'm **Carafaad Mohamed Cumar (Wahidle)**, a Full Stack Software Engineer focused on building modern web and mobile applications.
+I'm **Carafaad Mohamed Cumar (Wahidle)**, a Full Stack Software Engineer and problem solver passionate about building modern web and mobile applications.
 
-I work with JavaScript technologies, backend development, API integration, and database-driven applications.
-
-I'm passionate about software development, technology, and continuously improving my technical skills.
+I enjoy analyzing challenges, finding practical solutions, and turning ideas into functional software. I continuously explore new technologies and improve my development skills.
 
 ---
 
@@ -22,6 +20,7 @@ I'm passionate about software development, technology, and continuously improvin
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### Backend Development
@@ -35,6 +34,8 @@ I'm passionate about software development, technology, and continuously improvin
 
 ### Databases
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 ### Development Tools & Platforms
@@ -49,11 +50,11 @@ I'm passionate about software development, technology, and continuously improvin
 
 ## 💡 What I Do
 
-- Build responsive web applications.
-- Develop mobile applications using React Native and Expo.
+- Build responsive and user-friendly web applications.
+- Develop cross-platform mobile applications.
 - Create backend services and REST APIs.
-- Design and work with databases.
-- Build full-stack applications.
+- Design and manage relational and NoSQL databases.
+- Analyze technical problems and develop practical software solutions.
 
 ---
 
@@ -68,4 +69,4 @@ I'm passionate about software development, technology, and continuously improvin
 
 ---
 
-⭐ *Always learning, building, and improving.*
+⭐ *Always learning, solving problems, and building solutions.*
