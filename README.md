@@ -46,17 +46,6 @@ I enjoy analyzing challenges, finding practical solutions, and turning ideas int
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
----
-
-## 💡 What I Do
-
-- Build responsive and user-friendly web applications.
-- Develop cross-platform mobile applications.
-- Create backend services and REST APIs.
-- Design and manage relational and NoSQL databases.
-- Analyze technical problems and develop practical software solutions.
-
----
 
 ## 🌐 Connect With Me
 
